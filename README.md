@@ -17,4 +17,11 @@ mes réalisations et mon évolution dans le domaine informatique.
 
 ## Projet
 
-Ce portfolio est un projet en cours de développement.
+Ce portfolio est un projet en cours de développement.## Fonctionnalités prévue
+
+## Fonctionnalités prévues
+
+- Présentation de mon profil
+- Présentation de mes compétences
+- Présentation de mes projets informatiques
+- Contact
