@@ -1,0 +1,20 @@
+# CyberPortfolio
+
+CyberPortfolio est un projet de portfolio personnel permettant de présenter
+mon parcours, mes compétences et mes projets dans les domaines de
+l'informatique, du développement et de la cybersécurité.
+
+## Objectif
+
+Créer un site web personnel pour présenter mes compétences,
+mes réalisations et mon évolution dans le domaine informatique.
+
+## Technologies envisagées
+
+- HTML
+- CSS
+- JavaScript
+
+## Projet
+
+Ce portfolio est un projet en cours de développement.
