@@ -1,0 +1,33 @@
+1. Quelle commande permet de créer une branche et de basculer dessus ?
+git switch -c nom-branche
+
+2. Quelles sont les trois zones principales de Git ?
+Le répertoire de travail (Working Directory), la zone de staging (Staging Area) et le dépôt (Repository).
+
+3. Quels marqueurs indiquent un conflit de fusion ?
+<<<<<<< HEAD
+=======
+>>>>>>> nom-branche
+
+4. Quelle commande permet d'annuler une fusion en cours ?
+git merge --abort
+
+5. Quelle commande permet de retirer un fichier de la zone de staging sans le supprimer ?
+git restore --staged nom-fichier
+
+6. Quelle commande permet de renommer un fichier suivi par Git ?
+git mv ancien-nom nouveau-nom
+
+7. À quoi sert le fichier .gitignore ? Donnez un exemple.
+Il permet d'indiquer à Git quels fichiers ou dossiers ne doivent pas être suivis.
+Exemple : *.log permet d'ignorer tous les fichiers se terminant par .log.
+
+8. Quelles commandes permettent de voir les différences entre les zones de Git ?
+git diff : compare le répertoire de travail avec la zone de staging.
+git diff --cached : compare la zone de staging avec le dernier commit.
+
+9. Pourquoi est-il recommandé de faire des commits fréquents et de petite taille ?
+Cela permet de suivre plus facilement les changements, de retrouver une erreur et de revenir à une version précédente si nécessaire.
+
+10. Quelle commande permet d'effectuer le premier push en configurant la branche distante ?
+git push -u origin main
