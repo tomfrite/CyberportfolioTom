@@ -1,0 +1,9 @@
+# Fichiers contenant des informations sensibles
+.env
+config_secret.txt
+
+# Dossier à ignorer
+temp/
+
+# Famille de fichiers à ignorer
+*.log

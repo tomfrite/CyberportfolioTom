@@ -25,3 +25,7 @@ Ce portfolio est un projet en cours de développement.## Fonctionnalités prévu
 - Présentation de mes compétences
 - Présentation de mes projets informatiques
 - Contact
+
+## Présentation du profil
+
+Cette section présente mon profil informatique et mes objectifs dans le domaine du développement et de la cybersécurité.
