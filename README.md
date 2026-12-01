@@ -29,4 +29,8 @@ Ce portfolio est un projet en cours de développement.## Fonctionnalités prévu
 ## Présentation du profil
 
 Cette section présente mon profil informatique et mes objectifs dans le domaine du développement et de la cybersécurité.
+<<<<<<< HEAD
 Modification de main pour créer le conflit
+
+Modification de la branche conflit-exercice
+ conflit-exercice
