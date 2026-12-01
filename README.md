@@ -29,3 +29,4 @@ Ce portfolio est un projet en cours de développement.## Fonctionnalités prévu
 ## Présentation du profil
 
 Cette section présente mon profil informatique et mes objectifs dans le domaine du développement et de la cybersécurité.
+Modification de la branche conflit-exercice
